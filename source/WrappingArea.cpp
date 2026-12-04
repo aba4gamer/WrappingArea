@@ -23,7 +23,7 @@ void WrappingArea::calcWarpPositions () {
     mPositions = WrappingAreaPositions();
     mPositions.rightX = mCenterPos.x + 500 * mAreaScale.x,
     mPositions.leftX = mCenterPos.x - 500 * mAreaScale.x;
-    if (mAreaFormType == AreaForm_CenteredCube)
+    if (mFormType == AreaForm_CenteredCube)
         mPositions.topY = mCenterPos.y + 500 * mAreaScale.y,
         mPositions.bottomY = mCenterPos.y - 500 * mAreaScale.y;
     else
